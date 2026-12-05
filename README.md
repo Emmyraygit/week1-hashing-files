@@ -11,3 +11,6 @@ If a file changes by even 1 byte, its hash changes completely. This proves evide
 
 ## Author
 Emmanuel Ayotunde - SkillMe Cybersecurity Week 1
+## Legal and Ethical Note
+
+This tool is for learning and authorized forensic use only. Only hash files you own or have permission to access. Do not use it on files without authorization.
