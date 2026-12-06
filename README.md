@@ -1,16 +1,13 @@
-# Week 1 - Hashing Files in Python
+# File Integrity Checker
 
-## What I Built
-A Python tool that computes SHA-256 hashes for every file in a folder to prove if a file was tampered with.
+A simple Python tool to detect changes in files.
 
-## How to Run
-python hash.py
+It creates a baseline of file hashes, then checks for ADDED, MODIFIED, and DELETED files. It also checks subfolders.
 
-## Why It Matters in Forensics
-If a file changes by even 1 byte, its hash changes completely. This proves evidence integrity.
+## How to use
 
-## Author
-Emmanuel Ayotunde - SkillMe Cybersecurity Week 1
-## Legal and Ethical Note
-
-This tool is for learning and authorized forensic use only. Only hash files you own or have permission to access. Do not use it on files without authorization.
+```bash
+python filewatch.py baseline test_folder
+python filewatch.py check test_folder
+ls README.md
+ls
