@@ -1,13 +1,20 @@
-# File Integrity Checker
+# File Integrity Monitor - Week 1 & 2
 
-A simple Python tool to detect changes in files.
+A Python tool that hashes files and detects changes.
 
-It creates a baseline of file hashes, then checks for ADDED, MODIFIED, and DELETED files. It also checks subfolders.
+## Week 1 - Hashing
+- `hash.py` hashes a file with SHA-256
+- `test_folder/` has sample files
 
-## How to use
+## Week 2 - Baseline & Check
+- `filewatch.py` can:
+    - `baseline` - save hashes of a folder to baseline.json
+    - `check` - compare current files vs baseline and report Added / Modified / Deleted
+- `test_filewatch.py` - 7 tests, all passing with pytest
 
-```bash
+## How to run
 python filewatch.py baseline test_folder
 python filewatch.py check test_folder
-ls README.md
-ls
+
+## How to test
+pytest test_filewatch.py -v
