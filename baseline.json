@@ -1,3 +1,9 @@
 {
-  "a.txt": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+  "test_folder/test1.txt": "389e668da091efa6247237ed1a81589a2703c831b29bf1613289d1efc5ded77d",
+  "test_folder/test.txt": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+  "test_folder/test2.txt": "167112362adb3b2041c11f7337437872f9d821e57e8c3edd68d87a1d0babd0f5",
+  "test_folder/test3.txt": "d14f73ffe9efb30f7e7ca5bda314561e07c1e2bb94e2692f9979b2bbe19de341",
+  "test_folder/final.txt": "0b762b0ebe0f3048c6aff2c62562ccc3ce8e201c7fff0d0645f96321cb80d4bd",
+  "test_folder/force.txt": "180f87c022b72377b41c5e6259d9ce8bd306326283ec533bd478eea78bbb1288",
+  "test_folder/final2.txt": "12f0209871af866a9ba47213519aa4af9530542bc8a7fedb578332c26802aae1"
 }
