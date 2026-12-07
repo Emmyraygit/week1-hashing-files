@@ -1,0 +1,5 @@
+2026-12-07 13:23:25 - INFO - Started monitoring test_folder every 3s
+2026-12-07 13:24:40 - INFO - Monitoring stopped by user (Ctrl+C)
+2026-12-07 13:25:08 - INFO - Started monitoring test_folder every 3s
+2026-12-07 13:25:26 - INFO - ADDED: newfile.txt
+2026-12-07 13:25:26 - INFO - ADDED: test1.txt
