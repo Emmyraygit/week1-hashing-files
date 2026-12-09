@@ -23,3 +23,5 @@ ADDED: test_folder/new.txt
 MODIFIED: test_folder/file1.txt
 DELETED: test_folder/old.txt
 No changes detected.
+## Screenshots
+![Dashboard](dashboard.png)
